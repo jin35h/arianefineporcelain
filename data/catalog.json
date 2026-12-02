@@ -1,0 +1,212 @@
+{
+  "collections": [
+    {
+      "id": "impress-celestial",
+      "name": "Impress Celestial",
+      "category": "impress",
+      "tagline": "Fine concentric rim reliefs in warm cream, ivory, and classic white glazes.",
+      "description": "Part of the signature Impress series, Celestial brings subtle architectural edge patterns and high-alumina commercial strength to five-star banquets and fine-dining rooms.",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Impress Celestial fine dining porcelain dinner plate with gourmet plating",
+      "badge": "Signature Line",
+      "skus": [
+        {
+          "sku": "ARN-CEL-270",
+          "name": "Celestial Flat Dinner Plate 27 cm",
+          "shape": "Round Flat",
+          "dimensions": "270 mm diameter",
+          "moq": "12 pcs / carton",
+          "certification": "Lucideon Edge-Chip & Thermal Shock Tested"
+        },
+        {
+          "sku": "ARN-CEL-230D",
+          "name": "Celestial Coupe Deep Plate 23 cm",
+          "shape": "Coupe Deep",
+          "dimensions": "230 mm / 420 ml",
+          "moq": "12 pcs / carton",
+          "certification": "Lucideon Microwave & Dishwasher Safe"
+        },
+        {
+          "sku": "ARN-CEL-160B",
+          "name": "Celestial Pasta & Soup Bowl 16 cm",
+          "shape": "Bowl",
+          "dimensions": "160 mm / 550 ml",
+          "moq": "24 pcs / carton",
+          "certification": "100% Bone-Ash Free Porcelain"
+        },
+        {
+          "sku": "ARN-CEL-320OV",
+          "name": "Celestial Oval Banquet Platter 32 cm",
+          "shape": "Oval Platter",
+          "dimensions": "320 x 225 mm",
+          "moq": "6 pcs / carton",
+          "certification": "Lucideon Metal-Mark Resistant"
+        },
+        {
+          "sku": "ARN-CEL-GN12",
+          "name": "Celestial GN 1/2 Rectangular Buffet Plate",
+          "shape": "GN Rectangle",
+          "dimensions": "325 x 265 mm",
+          "moq": "6 pcs / carton",
+          "certification": "Oven-to-Table Thermal Shock Rated"
+        },
+        {
+          "sku": "ARN-CEL-220CS",
+          "name": "Celestial Espresso Cup & Saucer",
+          "shape": "Cup & Saucer",
+          "dimensions": "90 ml cup / 120 mm saucer",
+          "moq": "24 sets / carton",
+          "certification": "Stackable HORECA Rim"
+        }
+      ]
+    },
+    {
+      "id": "freckles-novelty-2026",
+      "name": "Freckles — New Novelty 2026",
+      "category": "lifestyle",
+      "tagline": "Organic warm-earth speckling with commercial vitrified porcelain durability.",
+      "description": "Our updated 2026 Freckles novelty range pairs a free-spirited, artisanal stoneware aesthetic with non-porous, vitrified commercial porcelain engineered for high-turn cafes and bistros.",
+      "image": "https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Freckles New Novelty 2026 speckled porcelain bowls and plates",
+      "badge": "New Novelty 2026",
+      "skus": [
+        {
+          "sku": "ARN-FRK-280",
+          "name": "Freckles Coupe Presentation Plate 28 cm",
+          "shape": "Coupe Plate",
+          "dimensions": "280 mm diameter",
+          "moq": "12 pcs / carton",
+          "certification": "Vitrified Reactive Glaze"
+        },
+        {
+          "sku": "ARN-FRK-190B",
+          "name": "Freckles Deep Ramen & Grain Bowl 19 cm",
+          "shape": "Deep Bowl",
+          "dimensions": "190 mm / 850 ml",
+          "moq": "12 pcs / carton",
+          "certification": "Lucideon Dishwasher Safe"
+        },
+        {
+          "sku": "ARN-FRK-240C",
+          "name": "Freckles Cappuccino Cup & Saucer",
+          "shape": "Cup & Saucer",
+          "dimensions": "240 ml cup / 155 mm saucer",
+          "moq": "24 sets / carton",
+          "certification": "Chip-Resistant Rolled Rim"
+        }
+      ]
+    },
+    {
+      "id": "vital-geometry",
+      "name": "Vital Coupe & Rectangle",
+      "category": "core",
+      "tagline": "Clean geometric silhouettes built for maximum stackability and buffet efficiency.",
+      "description": "Vital offers Coupe, Rectangle, and Square configurations engineered to optimize kitchen storage, speed up banquet plating, and resist edge chipping across thousands of wash cycles.",
+      "image": "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Vital geometric white porcelain plates stacked for hotel service",
+      "badge": "Core HORECA",
+      "skus": [
+        {
+          "sku": "ARN-VIT-260SQ",
+          "name": "Vital Square Dinner Plate 26 cm",
+          "shape": "Square",
+          "dimensions": "260 x 260 mm",
+          "moq": "12 pcs / carton",
+          "certification": "Lucideon Certified"
+        },
+        {
+          "sku": "ARN-VIT-300RC",
+          "name": "Vital Rectangular Sharing Platter 30 cm",
+          "shape": "Rectangle",
+          "dimensions": "300 x 180 mm",
+          "moq": "6 pcs / carton",
+          "certification": "Lucideon Certified"
+        }
+      ]
+    },
+    {
+      "id": "artisan-studio",
+      "name": "Artisan & Kama Lifestyle",
+      "category": "lifestyle",
+      "tagline": "Hand-thrown studio pottery character with high-fired porcelain resilience.",
+      "description": "Inspired by studio ceramics and earthy mineral glazes, Artisan and Kama elevate contemporary Asian, Mediterranean, and farm-to-table tasting menus.",
+      "image": "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Artisan and Kama lifestyle glazed porcelain tableware bowls",
+      "badge": "Lifestyle Glaze",
+      "skus": [
+        {
+          "sku": "ARN-ART-250",
+          "name": "Artisan Organic Rim Plate 25 cm",
+          "shape": "Organic Round",
+          "dimensions": "250 mm diameter",
+          "moq": "12 pcs / carton",
+          "certification": "Non-Porous Vitrified Body"
+        },
+        {
+          "sku": "ARN-KAM-170",
+          "name": "Kama Earth Glaze Tapas Bowl 17 cm",
+          "shape": "Bowl",
+          "dimensions": "170 mm / 480 ml",
+          "moq": "18 pcs / carton",
+          "certification": "Lead & Cadmium Free Glaze"
+        }
+      ]
+    },
+    {
+      "id": "privilege-dazzle",
+      "name": "Privilege & Dazzle",
+      "category": "impress",
+      "tagline": "Refined banquet proportions and luminous surface textures for luxury hospitality.",
+      "description": "Tailored for grand ballrooms, executive lounges, and signature hotel restaurants seeking timeless white-body brilliance and bespoke rim banding.",
+      "image": "https://images.unsplash.com/photo-1590422749897-47036da0b0ff?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Privilege and Dazzle luxury hotel dining porcelain setting",
+      "badge": "Banquet & Luxury",
+      "skus": [
+        {
+          "sku": "ARN-PRV-300",
+          "name": "Privilege Show Plate 30 cm",
+          "shape": "Wide Rim",
+          "dimensions": "300 mm diameter",
+          "moq": "6 pcs / carton",
+          "certification": "Custom Logo Banding Ready"
+        },
+        {
+          "sku": "ARN-DAZ-210",
+          "name": "Dazzle Dessert & Starter Plate 21 cm",
+          "shape": "Round",
+          "dimensions": "210 mm diameter",
+          "moq": "12 pcs / carton",
+          "certification": "Lucideon Scratch Resistant"
+        }
+      ]
+    },
+    {
+      "id": "serenity-cutlery",
+      "name": "Serenity Cutlery & Serviceware",
+      "category": "cutlery",
+      "tagline": "18/10 stainless steel cutlery and porcelain beverage serviceware.",
+      "description": "Balanced 18/10 cutlery and precision-poured porcelain teapots and saucers designed to pair seamlessly with every Ariane dinnerware collection.",
+      "image": "https://images.unsplash.com/photo-1642589077597-e000fd35c938?auto=format&fit=crop&w=900&q=80",
+      "alt": "Ariane Serenity porcelain cup saucer and fine dining cutlery accompaniment",
+      "badge": "Cutlery & Service",
+      "skus": [
+        {
+          "sku": "ARN-SER-DFK",
+          "name": "Serenity 18/10 Table Fork & Knife Set",
+          "shape": "Cutlery",
+          "dimensions": "205 mm / 3.5 mm gauge",
+          "moq": "24 sets / box",
+          "certification": "Commercial Dishwasher Safe"
+        },
+        {
+          "sku": "ARN-SER-TP450",
+          "name": "Serenity Porcelain Teapot with Infuser",
+          "shape": "Serviceware",
+          "dimensions": "450 ml capacity",
+          "moq": "6 pcs / carton",
+          "certification": "Drip-Free Spout Design"
+        }
+      ]
+    }
+  ]
+}
