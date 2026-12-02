@@ -1,4 +1,4 @@
-User-agent: *
+﻿User-agent: *
 Allow: /
 
 # Block legacy unmaintained paths and outdated 2024 PDFs
@@ -6,4 +6,4 @@ Disallow: /current-jobs/
 Disallow: /wp-content/uploads/2024/
 Disallow: /api/
 
-Sitemap: https://arianefineporcelain.com/sitemap.xml
+Sitemap: https://arianefineporcelain.vercel.app/sitemap.xml
